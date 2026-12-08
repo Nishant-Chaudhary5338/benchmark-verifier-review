@@ -1,0 +1,13 @@
+version = "1.0"
+
+[metadata]
+category = "software-engineering"
+tags = ["refactoring", "python", "dependencies"]
+difficulty_explanation = "The agent has to find a layering that removes the cycle while keeping every public name and the billing.invoices.Invoice import path working."
+verification_explanation = "Tests confirm the cycle is gone, the public API is still exported, the existing suite passes and prices match the fixtures."
+
+[verifier]
+timeout_sec = 120
+
+[agent]
+timeout_sec = 1800
